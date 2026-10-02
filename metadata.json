@@ -1,0 +1,18 @@
+{
+    "KPlugin": {
+        "Authors": [
+            { "Name": "Daniel" }
+        ],
+        "Category": "Application Launchers",
+        "Description": "A full-screen, tile-based application launcher styled after the Windows 8 Start screen. Tile colors can follow your Plasma color scheme or use the classic Windows 8 palette.",
+        "Icon": "start-here-kde",
+        "Id": "local.win8startscreen",
+        "License": "GPL-3.0-or-later",
+        "Name": "Win8 Start Screen",
+        "Version": "1.0"
+    },
+    "X-Plasma-API-Minimum-Version": "6.0",
+    "X-Plasma-Provides": [
+        "org.kde.plasma.launchermenu"
+    ]
+}

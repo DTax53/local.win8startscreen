@@ -1,0 +1,62 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<kcfg xmlns="http://www.kde.org/standards/kcfg/1.0"
+      xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+      xsi:schemaLocation="http://www.kde.org/standards/kcfg/1.0
+      http://www.kde.org/standards/kcfg/1.0/kcfg.xsd">
+  <kcfgfile name=""/>
+  <group name="General">
+    <!-- 0 = Follow Plasma color scheme, 1 = Classic Windows 8 palette,
+         2 = Single accent color, 3 = Native KDE style (flat theme surfaces) -->
+    <entry name="tileColorMode" type="Int">
+      <default>0</default>
+    </entry>
+    <entry name="accentColor" type="Color">
+      <default>#2D89EF</default>
+    </entry>
+    <entry name="columns" type="Int">
+      <default>7</default>
+    </entry>
+    <entry name="tileSize" type="Int">
+      <default>110</default>
+    </entry>
+    <entry name="tileSpacing" type="Int">
+      <default>8</default>
+    </entry>
+    <entry name="showLabels" type="Bool">
+      <default>true</default>
+    </entry>
+    <!-- Matches Kicker's appNameFormat: 0 = Name, 1 = Generic name, 2 = Name (Generic), 3 = Generic (Name) -->
+    <entry name="appNameFormat" type="Int">
+      <default>0</default>
+    </entry>
+    <entry name="animateTiles" type="Bool">
+      <default>true</default>
+    </entry>
+    <entry name="transparentBackground" type="Bool">
+      <default>true</default>
+    </entry>
+    <entry name="scrollHorizontal" type="Bool">
+      <default>true</default>
+    </entry>
+    <entry name="showTooltips" type="Bool">
+      <default>true</default>
+    </entry>
+    <entry name="menuIcon" type="String">
+      <default>start-here-kde</default>
+    </entry>
+    <!-- Custom solid background color. Empty string = use theme/tile-mode default. -->
+    <entry name="menuBgColor" type="String">
+      <default></default>
+    </entry>
+    <!-- Custom background image path. Empty = no image. -->
+    <entry name="menuBgImage" type="String">
+      <default></default>
+    </entry>
+    <!-- JSON array of pinned app urls, in tile order. Empty = no tiles pinned
+         (a traditional "pin what you want" approach rather than Windows 8's
+         everything-shown-by-default start screen). -->
+    <entry name="tileLayout" type="String">
+      <default></default>
+    </entry>
+  </group>
+</kcfg>
