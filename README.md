@@ -109,4 +109,4 @@ Released under the **GPL-3.0-or-later**, as declared in `metadata.json`.
 
 ## Author
 
-Daniel, [@DTax53](https://github.com/DTax53)
+[@DTax53](https://github.com/DTax53)
