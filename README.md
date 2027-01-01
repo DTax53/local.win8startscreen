@@ -3,8 +3,7 @@
 A full-screen, tile-based application launcher for **KDE Plasma 6**, styled after the Windows 8 Start screen. Pin your apps as live-style tiles, organise them into named groups, and launch anything by simply typing.
 
 > **Status:** works, but still somewhat unpolished. Expect rough edges.
-
-<!-- Add a screenshot here, e.g. ![Start screen](docs/screenshot.png) -->
+![Start screen](Screenshot_20270101_160325.png)
 
 ## Features
 
